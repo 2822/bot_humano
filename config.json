@@ -1,0 +1,12 @@
+{
+  "buttons": {
+    "start_battle": { "x": 100, "y": 200, "description": "Botón principal de batalla en lobby" },
+    "confirm_phase": { "x": 150, "y": 350, "description": "Confirmar entrada a la fase" },
+    "next_button": { "x": 200, "y": 500, "description": "Avanzar desde la pantalla de resultados" }
+  },
+  "delays": {
+    "min_wait": 1.5,
+    "max_wait": 4.0,
+    "combat_estimate": 60
+  }
+}
